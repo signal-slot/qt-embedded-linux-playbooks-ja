@@ -1,0 +1,2 @@
+ugrep: warning: /usr/lib64/qt6/include/QtQml/qtqml-config.h: No such file or directory
+8:#define QT_FEATURE_qml_debug 1

@@ -1,0 +1,4 @@
+__pycache__/
+*.pyc
+# gen-photo.py の生成物（repositoryにbinaryを置かない）
+/samples/perf-listview/assets/

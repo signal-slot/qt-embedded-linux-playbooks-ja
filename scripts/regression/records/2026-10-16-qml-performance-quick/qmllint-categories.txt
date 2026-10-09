@@ -1,0 +1,6 @@
+unqualified 2
+missing-property 0
+incompatible-type 0
+import 0
+unresolved-type 0
+compiler 8

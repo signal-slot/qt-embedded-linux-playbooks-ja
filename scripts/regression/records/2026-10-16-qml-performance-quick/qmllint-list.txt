@@ -1,0 +1,10 @@
+Main.qml 7 compiler Member arguments of QtObject::application with type QQmlApplication can be shadowed
+Main.qml 7 compiler Could not compile binding for fixed: Cannot use shadowable base type for further lookups: QQmlApplication::arg
+Main.qml 19 compiler Could not compile binding for fixed: Cannot access value for name win
+Main.qml 19 unqualified Unqualified access
+Main.qml 19 compiler Could not compile binding for fixed: Cannot load property fixed from QVariant.
+Main.qml 19 compiler Could not compile binding for tick: Cannot access value for name win
+Main.qml 19 unqualified Unqualified access
+Main.qml 19 compiler Could not compile binding for tick: Cannot load property tick from QVariant.
+Card.qml 12 compiler Could not determine signature of function score: Functions without type annotations won't be compiled
+Card.qml 12 compiler Could not compile function score: function without return type annotation returns conversion to double. This m

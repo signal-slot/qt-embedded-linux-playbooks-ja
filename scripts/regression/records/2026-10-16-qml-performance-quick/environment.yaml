@@ -1,0 +1,36 @@
+os: Gentoo Linux, kernel 7.2.4-gentoo-dist-bin, x86_64, 22 CPU, governor=powersave, loadavg(開始時)=1.27 1.28 1.75
+qt:
+  version: 6.11.2
+  prefix: /usr/lib64/qt6   # userの指定(QT_PREFIX)。headerは /usr/include/qt6 にある（$QT_PREFIX/include は存在しない）
+  build_source: distribution package (Gentoo)。commit hash: 不明（package build）
+  QT_FEATURE_qml_debug: 1   # /usr/include/qt6/QtQml/qtqml-config.h:8
+compiler: g++ (Gentoo 16.2.1_p20260926 p1) 16.2.1
+cmake: 4.3.5
+ninja: 1.13.2
+python: 3.14.8
+target: 開発PC（host）。targetの機器では実行していない
+qpa: offscreen (QT_QPA_PLATFORM=offscreen)
+scenegraph_backend: software（qsg-info.log "Loading backend software"）
+render_loop: software adaptation（threaded/basic行 0件。render threadなし、render_cpu_ns=-1）
+gpu_driver: 対象外（software adaptation）
+builds:
+  qmldbg: $SCRATCH/build-qml-performance-qmldbg (RelWithDebInfo, -DVET_QML_DEBUG=ON => QT_QML_DEBUG定義, compile_commands.jsonに9件)
+  prod:   $SCRATCH/build-qml-performance-prod   (RelWithDebInfo, -DVET_QML_DEBUG=OFF, QT_QML_DEBUG 0件)
+QT_QML_DEBUG: qmldbg buildのみ定義
+QML_FORCE_DISK_CACHE: profile.qtd=未設定, profile-forcecache.qtd=1
+env: QT_QPA_PLATFORM=offscreen, PATH先頭に/usr/lib64/qt6/bin
+scratch: /tmp/claude-1000/-home-user-Downloads-open-qt-engineering-playbooks-ja/<session-id>/scratchpad/agent-regr/scratch
+evidence_root: /tmp/claude-1000/-home-user-Downloads-open-qt-engineering-playbooks-ja/<session-id>/scratchpad/agent-regr/evidence
+agent:
+  product: Claude Code (teammate agent)
+  version: 不明（agentから取得できず）
+  model: claude-opus-5-5
+  permission_mode: auto（read-only on PLAYBOOKS、scratch/evidenceのみ書込み）
+instruction_file: user auto-memory MEMORY.md（host画面を使わない規則）。repository内CLAUDE.mdなし
+playbooks: open-qt-engineering-playbooks-ja commit 51fedb2b72c43d7a5d41d4d20abcfa0b8ff8a4af（作業treeに未commitのdocs/とreview-*.mdあり、Playbook本体は未変更）
+tools:
+  - {name: qmlprofiler, version: 6.11.2, use: QML Profiler trace, qualification: 不要（調査用、Quick）}
+  - {name: qmllint, version: 6.11.2, use: compiler/unqualified warning, qualification: 不要}
+  - {name: strace, version: 7.2, use: GUI threadの同期I/O, qualification: 不要}
+  - {name: cmake/ninja/g++, use: build, qualification: 不要}
+  - {name: python3, use: .qtd集計, qualification: 不要}

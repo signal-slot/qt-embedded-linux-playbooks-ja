@@ -1,0 +1,26 @@
+== Binding
+     169.3 ms  n=  1881  Card.qml:33  
+     132.2 ms  n=  1881  Main.qml:19  
+       1.4 ms  n=   405  Main.qml:19  
+       0.6 ms  n=   405  Card.qml:15  
+       0.5 ms  n=     1  Main.qml:17  
+== Javascript
+     165.9 ms  n=  1881  Card.qml:33  expression for text
+     162.1 ms  n=  1881  Card.qml:12  score
+     132.7 ms  n=   226  Main.qml:10  expression for onTriggered
+       1.0 ms  n=   405  Main.qml:19  expression for fixed
+       0.9 ms  n=   406  Main.qml:19  expression for width
+== HandlingSignal
+     132.8 ms  n=   226  Main.qml:10  
+== Creating
+      54.7 ms  n=     2  Main.qml:11  QtQuick/ListView
+      42.3 ms  n=   810  Card.qml:19  QtQuick/Image
+      38.8 ms  n=   810  Card.qml:13  QtQuick/Rectangle
+      37.4 ms  n=   810  Card.qml:31  QtQuick/Text
+      19.3 ms  n=   405  Main.qml:19  Card
+== Compiling
+       5.5 ms  n=     1  Main.qml:0  qrc:/qt/qml/VetApp/Main.qml
+       1.2 ms  n=     1  Card.qml:0  qrc:/qt/qml/VetApp/Card.qml
+       0.3 ms  n=     1  Unknown  
+       0.3 ms  n=     1  BlurItem.qml:0  qrc:/data/BlurItem.qml
+       0.0 ms  n=     1  Main.qml:0  qrc:/qt/qml/VetApp/Main.qml

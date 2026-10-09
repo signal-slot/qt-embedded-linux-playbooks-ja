@@ -1,0 +1,91 @@
+# Playbook一覧
+
+各行の「検証状況」は、公開者がそのPlaybookをどこまで確かめたかの区分です（`COMMON-ORG.md`の「Playbookの検証状況」）。scenario実行済みは一連の手順をsample projectで最後まで実行したもの、command実行済みは判定に使うcommandの一部を手元で実行したもの、source照合済みは文言とflagをQt sourceと照合しただけのもの、未検証は手順案です。環境と日付は各Playbookの「根拠（source位置）」の最初の項目にあります。この区分は公開者が確かめた範囲を示すもので、`scripts/regression/run.sh`の代表試験を含めて、全Playbookがどの環境でも実行できることを保証するものではありません。
+
+- [QML/C++境界をreviewする](architecture/review-qml-cpp-boundary.md)（検証状況: command実行済み）
+- [Qt application architectureをreviewする](architecture/review-qt-architecture.md)（検証状況: source照合済み）
+- [Qt threading設計をreviewする](architecture/review-threading.md)（検証状況: command実行済み）
+- [Qt code reviewを行う](consulting/code-review.md)（検証状況: source照合済み）
+- [Qt開発工数を見積もる](consulting/estimate-qt-work.md)（検証状況: source照合済み）
+- [Qtの実現性PoCを作る](consulting/feasibility-poc.md)（検証状況: command実行済み）
+- [license相談のための技術的事実をまとめる](consulting/license-technical-facts.md)（検証状況: source照合済み）
+- [診断と連携確認のための最小Qt sampleを作る](consulting/sample-program.md)（検証状況: command実行済み）
+- [Qt案件の技術調査を行う](consulting/technical-discovery.md)（検証状況: source照合済み）
+- [Qt build failureを調査する](debugging/investigate-build-failure.md)（検証状況: command実行済み）
+- [Qt applicationのcrashを調査する](debugging/investigate-crash.md)（検証状況: command実行済み）
+- [Qtのhang / UI freezeを調査する](debugging/investigate-hang-or-ui-freeze.md)（検証状況: command実行済み）
+- [Qt applicationのmemory増加を調査する](debugging/investigate-memory-leak.md)（検証状況: command実行済み）
+- [Qt本体のbugかどうか調査する](debugging/investigate-qt-framework-bug.md)（検証状況: source照合済み）
+- [Qt描画不具合を調査する](debugging/investigate-rendering-problem.md)（検証状況: command実行済み）
+- [製品用の最小Qt runtimeをbuildする](deployment/build-custom-qt-runtime.md)（検証状況: source照合済み）
+- [Qt projectのCI/CDを構築・修復する](deployment/ci-cd-for-qt.md)（検証状況: source照合済み）
+- [再現可能なQt SDKを作る](deployment/create-qt-sdk.md)（検証状況: source照合済み）
+- [Qt applicationのdeploymentを自動化する](deployment/qt-application-deployment.md)（検証状況: command実行済み）
+- [Qt製品のrelease readinessを確認する](deployment/release-readiness.md)（検証状況: command実行済み）
+- [Figma designをproduction QMLへ落とし込む](design/figma-to-qml.md)（検証状況: source照合済み）
+- [QtでHMI concept prototypeを作る](design/hmi-concept-prototype.md)（検証状況: source照合済み）
+- [Qt Design Studioの開発workflowを整える](design/qt-design-studio-workflow.md)（検証状況: source照合済み）
+- [Qt UI/UX実装品質をreviewする](design/ui-ux-implementation-review.md)（検証状況: source照合済み）
+- [新しいembedded boardでQtをbring-upする](embedded/bring-up-new-board.md)（検証状況: command実行済み）
+- [Qt EGLFSをdebugする](embedded/eglfs-debugging.md)（検証状況: command実行済み）
+- [QtとGPU driverの相互作用を調査する](embedded/gpu-driver-investigation.md)（検証状況: command実行済み）
+- [Qt Multimedia / GStreamerをdebugする](embedded/gstreamer-qt-debugging.md)（検証状況: command実行済み）
+- [Qt on Waylandをdebugする](embedded/wayland-debugging.md)（検証状況: source照合済み）
+- [Yocto製品へQt applicationを統合しOTAで配布する](embedded/yocto-app-integration-ota.md)（検証状況: command実行済み）
+- [YoctoとQtのintegration問題を調査する](embedded/yocto-qt-integration.md)（検証状況: source照合済み）
+- [壊れたQt build環境を修復する](environment/fix-qt-build-environment.md)（検証状況: source照合済み）
+- [顧客環境を再現する](environment/reproduce-customer-environment.md)（検証状況: command実行済み）
+- [Qtのcross compile環境を構築する](environment/setup-cross-compilation.md)（検証状況: command実行済み）
+- [Qt開発環境を構築する](environment/setup-development-environment.md)（検証状況: command実行済み）
+- [Yocto上のQt開発環境を構築する](environment/setup-yocto-qt.md)（検証状況: command実行済み）
+- [Qt上のOpenGL/OpenGL ES問題を診断する](graphics/opengl-diagnosis.md)（検証状況: source照合済み）
+- [OpenGLからVulkanへの移行を評価する](graphics/opengl-to-vulkan-assessment.md)（検証状況: source照合済み）
+- [Qt Quick 3Dの問題を調査する](graphics/qt-quick-3d-investigation.md)（検証状況: source照合済み）
+- [Qt上のVulkan問題を診断する](graphics/vulkan-diagnosis.md)（検証状況: source照合済み）
+- [Qt technical debtを優先順位付けする](maintenance/triage-qt-technical-debt.md)（検証状況: command実行済み）
+- [Qt projectのdependencyを安全に更新する](maintenance/upgrade-dependencies.md)（検証状況: source照合済み）
+- [古いQt codebaseを段階的にmodernizeする](migration/legacy-qt-modernization.md)（検証状況: command実行済み）
+- [qmakeからCMakeへ移行する](migration/qmake-to-cmake.md)（検証状況: source照合済み）
+- [Qt 6のversion upgradeを行う](migration/qt-version-upgrade.md)（検証状況: source照合済み）
+- [Qt 5からQt 6へ移行する](migration/qt5-to-qt6.md)（検証状況: source照合済み）
+- [Qtのinput latencyを調査する](performance/input-latency.md)（検証状況: source照合済み）
+- [Qt性能測定の共通harnessを作る](performance/measurement-harness.md)（検証状況: scenario実行済み）
+- [Qtのmemory footprintを削減する](performance/memory-performance.md)（検証状況: source照合済み）
+- [Qt applicationの性能を調査し改善する](performance/performance-investigation.md)（検証状況: scenario実行済み）
+- [QML / Qt Quickの性能を調査する](performance/qml-performance.md)（検証状況: command実行済み）
+- [Qt描画性能を改善する](performance/rendering-performance.md)（検証状況: command実行済み）
+- [Qt applicationの起動時間を改善する](performance/startup-performance.md)（検証状況: source照合済み）
+- [Qtを新しいOS/BSPへbase portingする](porting/base-porting.md)（検証状況: command実行済み）
+- [Qt applicationを別platformへ移植する](porting/cross-platform-port.md)（検証状況: source照合済み）
+- [Qtとmiddlewareをintegrationする](porting/middleware-integration.md)（検証状況: command実行済み）
+- [QtとWebのhybrid構成を設計・実装する](porting/native-web-hybrid.md)（検証状況: source照合済み）
+- [他frameworkのapplicationをQtへ移植する](porting/port-to-qt.md)（検証状況: source照合済み）
+- [Qt開発へcoding agentを安全に導入する](process/ai-assisted-qt-development.md)（検証状況: command実行済み）
+- [Qt開発toolを導入する](process/introduce-qt-tools.md)（検証状況: command実行済み）
+- [Qt開発workflowをmodernizeする](process/modernize-development-workflow.md)（検証状況: command実行済み）
+- [Qt projectのcode coverageを導入・改善する](quality/code-coverage.md)（検証状況: command実行済み）
+- [SquishによるQt GUI testを構築・改善する](quality/squish-test-automation.md)（検証状況: 未検証）
+- [Qt/C++ codeへstatic analysisを適用する](quality/static-analysis.md)（検証状況: command実行済み）
+- [Qt製品のtest automation基盤を作る](quality/test-automation-framework.md)（検証状況: source照合済み）
+- [Qtのfixを旧versionへbackportする](support/backport-qt-fix.md)（検証状況: command実行済み）
+- [EOL/旧Qt製品を保守する](support/legacy-qt-support.md)（検証状況: command実行済み）
+- [製品用Qt patchsetを保守する](support/maintain-private-qt-patchset.md)（検証状況: command実行済み）
+- [Qt技術相談を一次切り分けする](support/triage-qt-support-request.md)（検証状況: source照合済み）
+- [AIでQt GUI testを作る](testing/ai-generated-gui-tests.md)（検証状況: source照合済み）
+- [AIでintegration testを作る](testing/ai-generated-integration-tests.md)（検証状況: source照合済み）
+- [AIで価値のあるunit testを増やす](testing/ai-generated-unit-tests.md)（検証状況: command実行済み）
+- [過去bugからAIでregression testを作る](testing/ai-test-generation-from-bug-history.md)（検証状況: command実行済み）
+- [AI支援でvisual regression testを作る](testing/ai-visual-regression-tests.md)（検証状況: source照合済み）
+- [Qt製品のtest戦略を作る](testing/create-test-strategy.md)（検証状況: command実行済み）
+- [既存Qt test suiteを改善する](testing/improve-existing-test-suite.md)（検証状況: source照合済み）
+- [Qt test failureを調査する](testing/investigate-test-failures.md)（検証状況: source照合済み）
+- [社内向けQt研修をcodebaseから作る](training/create-internal-qt-training.md)（検証状況: 未検証）
+- [Qt projectへのonboardingを行う](training/project-onboarding.md)（検証状況: 未検証）
+- [QML / Qt Quickの導入研修を行う](training/qml-qt-quick-onboarding.md)（検証状況: command実行済み）
+- [C++経験者向けのQt導入研修を行う](training/qt-for-cpp-engineers.md)（検証状況: source照合済み）
+- [Qt入門を実projectで行う](training/qt-introduction.md)（検証状況: source照合済み）
+- [Qt upstream regressionを特定する](upstream/investigate-upstream-regression.md)（検証状況: source照合済み）
+- [Qt Gerritへ出せるchangeを準備する](upstream/prepare-gerrit-change.md)（検証状況: command実行済み）
+- [Qt問題の最小reproducerを作る](upstream/prepare-minimal-reproducer.md)（検証状況: source照合済み）
+- [Qtへの高品質なbug reportを作る](upstream/prepare-qt-bug-report.md)（検証状況: source照合済み）
+- [Qt本体のpatchを作る](upstream/prepare-qt-patch.md)（検証状況: command実行済み）

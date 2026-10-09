@@ -1,0 +1,42 @@
+-- The CXX compiler identification is GNU 16.2.1
+-- Detecting CXX compiler ABI info
+-- Detecting CXX compiler ABI info - done
+-- Check for working CXX compiler: /usr/bin/c++ - skipped
+-- Detecting CXX compile features
+-- Detecting CXX compile features - done
+-- Performing Test CMAKE_HAVE_LIBC_PTHREAD
+-- Performing Test CMAKE_HAVE_LIBC_PTHREAD - Success
+-- Found Threads: TRUE
+-- Performing Test HAVE_STDATOMIC
+-- Performing Test HAVE_STDATOMIC - Success
+-- Found WrapAtomic: TRUE
+-- Found OpenGL: /usr/lib64/libOpenGL.so
+-- Found WrapOpenGL: TRUE
+-- Found WrapVulkanHeaders: /usr/include
+-- Configuring done (0.8s)
+-- Generating done (0.0s)
+-- Build files have been written to: /tmp/claude-1000/-home-user-Downloads-open-qt-engineering-playbooks-ja/<session-id>/scratchpad/agent-regr/scratch/build-qml-performance-qmldbg
+[1/24] Copying vetapp qml sources into build dir
+[2/24] Copying vetapp qml resources into build dir
+[3/24] Running qmlimportscanner for vetapp
+[4/24] Populating .qmlls.ini file at /tmp/claude-1000/-home-user-Downloads-open-qt-engineering-playbooks-ja/<session-id>/scratchpad/agent-regr/scratch/build-qml-performance-qmldbg/.qt/.qmlls.build.ini
+[5/24] Automatic MOC and UIC for target vetapp
+[6/24] Running AUTOMOC file extraction for target vetapp
+[7/24] Running rcc for resource qmake_VetApp
+[8/24] Running rcc for resource vetapp_raw_qml_0
+[9/24] Generating .rcc/qmlcache/vetapp_qmlcache_loader.cpp
+[10/24] Running moc --collect-json for target vetapp
+[11/24] Automatic QML type registration for target vetapp
+[12/24] Generating .rcc/qmlcache/vetapp_Card_qml.cpp, .rcc/qmlcache/vetapp_Card_qml.cpp.aotstats
+[13/24] Generating .rcc/qmlcache/vetapp_Main_qml.cpp, .rcc/qmlcache/vetapp_Main_qml.cpp.aotstats
+[14/24] Running rcc for resource vetapp_raw_res_0
+[15/24] Building CXX object CMakeFiles/vetapp.dir/vetapp_autogen/mocs_compilation.cpp.o
+[16/24] Building CXX object CMakeFiles/vetapp.dir/.qt/rcc/qrc_qmake_VetApp.cpp.o
+[17/24] Building CXX object CMakeFiles/vetapp.dir/.qt/rcc/qrc_vetapp_raw_qml_0.cpp.o
+[18/24] Building CXX object CMakeFiles/vetapp.dir/.qt/rcc/qrc_vetapp_raw_res_0.cpp.o
+[19/24] Building CXX object CMakeFiles/vetapp.dir/vetapp_qmltyperegistrations.cpp.o
+[20/24] Building CXX object CMakeFiles/vetapp.dir/.rcc/qmlcache/vetapp_Main_qml.cpp.o
+[21/24] Building CXX object CMakeFiles/vetapp.dir/.rcc/qmlcache/vetapp_Card_qml.cpp.o
+[22/24] Building CXX object CMakeFiles/vetapp.dir/.rcc/qmlcache/vetapp_qmlcache_loader.cpp.o
+[23/24] Building CXX object CMakeFiles/vetapp.dir/main.cpp.o
+[24/24] Linking CXX executable vetapp

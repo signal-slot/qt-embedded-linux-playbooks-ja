@@ -1,0 +1,18 @@
+# SPDX-License-Identifier: MIT OR Apache-2.0
+# SPDX-FileCopyrightText: 2026 Signal Slot Inc.
+# Static checks and unit tests of the corpus. The execution-level regression (scripts/regression/run.sh --strict)
+# needs Qt, clang-tidy and Pillow and is not run here.
+name: check
+on:
+  pull_request:
+  push:
+    branches: [main]
+permissions:
+  contents: read
+jobs:
+  static:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: scripts/check_all.sh
+        run: bash scripts/check_all.sh
